@@ -138,7 +138,6 @@ if __name__ == "__main__":
             global ser
             # with serial.Serial(sys.argv[1], 115200*8) as ser:
             with serial.Serial(sys.argv[1], 1000000) as ser:
-                spi_end()
                 spi_begin()
                 program_flash(data)
                 spi_end()
