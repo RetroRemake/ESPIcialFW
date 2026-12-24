@@ -143,4 +143,3 @@ if __name__ == "__main__":
                 spi_end()
                 ser.write(b'\xf0')
 
-
