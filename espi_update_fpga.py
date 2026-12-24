@@ -142,4 +142,3 @@ if __name__ == "__main__":
                 program_flash(data)
                 spi_end()
                 ser.write(b'\xf0')
-
